@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">炘沂</string>
+    <string name="app_tagline">以流火之势，通万物之桥</string>
+
+    <!-- Home / sections -->
+    <string name="section_text">智能文本</string>
+    <string name="section_image">图像生成</string>
+    <string name="section_video">视频创作</string>
+    <string name="section_audio">语音音频</string>
+    <string name="section_files">文件解析</string>
+    <string name="section_tools">实用工具</string>
+    <string name="section_settings">设置与 API</string>
+
+    <!-- Section descriptions -->
+    <string name="section_text_desc">聊天 · 创作 · 翻译 · 润色 · 总结</string>
+    <string name="section_image_desc">文生图 · 图生图 · 修图 · 识图</string>
+    <string name="section_video_desc">文生视频 · 剪辑 · 配音 · 字幕</string>
+    <string name="section_audio_desc">TTS · 转写 · 变声 · 降噪</string>
+    <string name="section_files_desc">文档解读 · 表格分析 · 批量处理</string>
+    <string name="section_tools_desc">学习 · 办公 · 生活 · 创意</string>
+
+    <!-- Chat -->
+    <string name="chat_input_hint">输入消息…</string>
+    <string name="chat_send">发送</string>
+    <string name="chat_clear">清空</string>
+    <string name="chat_empty_hint">流火相迎，开口即燃</string>
+
+    <!-- Image -->
+    <string name="image_prompt_hint">描述你想要的画面…</string>
+    <string name="image_generate">开始生成</string>
+    <string name="image_style">风格</string>
+    <string name="image_size">尺寸</string>
+    <string name="image_count">数量</string>
+
+    <!-- Settings -->
+    <string name="settings_api_keys">API 密钥管理</string>
+    <string name="settings_providers">AI 提供商</string>
+    <string name="settings_about">关于炘沂</string>
+
+    <!-- Misc -->
+    <string name="placeholder_coming_soon">敬请期待，正在接入中…</string>
+    <string name="api_key_missing_title">尚未配置 API Key</string>
+    <string name="api_key_missing_message">请前往 \"设置 → API 密钥管理\" 配置你的 API Key 以启用此功能。</string>
+    <string name="action_goto_settings">前往设置</string>
+    <string name="action_use_mock">使用演示数据</string>
+</resources>

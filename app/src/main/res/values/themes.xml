@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base app theme - actual Compose theming happens in Kotlin -->
+    <style name="Theme.Xinyi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Splash theme: Android 12+ uses windowSplashScreen* attributes via core-splashscreen -->
+    <style name="Theme.Xinyi.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/xinyi_splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_xinyi_flame</item>
+        <item name="postSplashScreenTheme">@style/Theme.Xinyi</item>
+    </style>
+</resources>

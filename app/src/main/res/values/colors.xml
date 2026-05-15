@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xinyi_splash_bg">#FF2A1810</color>
+    <color name="xinyi_primary">#FFFF6A3D</color>
+    <color name="xinyi_accent">#FFFFB259</color>
+</resources>
